@@ -1,1 +1,1 @@
-Version 14 — focused project-gallery refinements
+Version 18 — compact PA gallery spacing and replacement stability plots.
